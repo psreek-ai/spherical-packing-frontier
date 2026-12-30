@@ -126,7 +126,7 @@ def draw_sphere_panel(ax, case: dict, audit: dict):
     ax.text(-1.14, 1.15, f"N = {n}", fontsize=13.5, fontweight="bold", color=title_col,
             ha="left", va="center", family="monospace")
 
-    badge_txt = "ONLY OPEN N≤32" if is_open else ("PROVEN 2026" if n not in (12, 24) else ("1943" if n == 12 else "1961"))
+    badge_txt = "OPEN FRONTIER" if is_open else ("PROVEN 2026" if n not in (12, 24) else ("1943" if n == 12 else "1961"))
     badge_bg = "#78350f" if is_open else "#1e293b"
     badge_fg = "#fde68a" if is_open else "#94a3b8"
     ax.text(1.14, 1.15, badge_txt, fontsize=7.8, fontweight="bold", color=badge_fg,

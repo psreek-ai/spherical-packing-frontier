@@ -365,7 +365,7 @@ def main():
       <div class="subtitle">16/16 Blind 15-Digit Exact Matches (12 in 3D S² + 4 in 4D S³) in 9.77 s • 50-Digit Decimal Certified</div>
     </div>
     <div class="badge-bar">
-      <span class="badge gold">N = 28: ONLY OPEN 3D CASE ≤ 32</span>
+      <span class="badge gold">N = 28: OPEN FRONTIER (1 OF 2 ≤ 32)</span>
       <span class="badge">Zero-Dependency C++17+OpenMP</span>
       <span class="badge">EMM + Hole-Teleport L-BFGS</span>
     </div>
@@ -423,7 +423,7 @@ def main():
       </div>
 
       <div class="note" id="caseNote">
-        Select any packing above. <strong>N = 28</strong> is the single remaining unproven 3D Tammes case for N ≤ 32 as of Dec 2026 — featuring 52 tight contacts and 1 floating rattler inside a central pocket!
+        Select any packing above. <strong>N = 28</strong> is one of the last two unproven 3D Tammes cases for N ≤ 32 (alongside N = 29) as of Dec 2026 — featuring 52 tight contacts and 1 floating rattler inside a central pocket!
       </div>
     </div>
   </div>

@@ -4,7 +4,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(C++17_%2B_Python_stdlib)-38bdf8?style=for-the-badge)](#reproduce)
 [![50-Digit Certified](https://img.shields.io/badge/Audit-50--Digit_Exact_Decimal-34d399?style=for-the-badge)](#50-digit-exact-decimal-audit)
 
-> **16 / 16 blind 15-digit exact matches in 9.77 seconds on 4 CPU cores** — including **`N = 28` on $S^2$ (the single remaining unproven 3D Tammes case for $N \le 32$ as of December 2026)**, plus rattler topologies (`N = 19, 20, 28`) and open 4D spherical codes on $S^3$ (`N = 13, 16, 24, 28`).
+> **16 / 16 blind 15-digit exact matches in 9.77 seconds on 4 CPU cores** — including **`N = 28` on $S^2$ (one of the last two unproven 3D Tammes cases for $N \le 32$, alongside $N = 29$, as of December 2026)**, plus rattler topologies (`N = 19, 20, 28`) and open 4D spherical codes on $S^3$ (`N = 13, 16, 24, 28`).
 
 ![Tammes Spherical Packing Frontier 3x4 Gallery](assets/tammes_frontier.png)
 
@@ -18,7 +18,7 @@ The **Tammes problem (1930)** asks for $N$ points $x_1, \dots, x_N$ on the unit 
 
 $$\mu^*(N, D) = \min_{x_1, \dots, x_N \in S^{D-1}} \max_{1 \le i < j \le N} \langle x_i, x_j \rangle.$$
 
-In 2026, computer-assisted proofs by Cohn, Gómez-Serrano, Kryvonos, Liehr, Taylor and Budnitz/Kępiński/Yu closed almost every remaining 3D case up to $N = 32$ — leaving **`N = 28` ($\mu \approx 0.773230262337963$, with 1 free-floating rattler) as the ONLY unproven 3D Tammes case for $N \le 32$**, while nearly all 4D cases on $S^3$ (except exact polytopes like the 24-cell) remain open.
+In 2026, computer-assisted proofs by Cohn, Gómez-Serrano, Kryvonos, Liehr, Taylor and Budnitz/Kępiński/Yu/mt0-svg closed almost every remaining 3D case up to $N = 32$ — leaving **`N = 28` ($\mu \approx 0.773230262337963$, with 1 free-floating rattler) and `N = 29` as the ONLY TWO unproven 3D Tammes cases for $N \le 32$**, while nearly all 4D cases on $S^3$ (except exact polytopes like the 24-cell) remain open.
 
 Naive smooth optimizers fail on hard Tammes cases for two physical reasons:
 1. **The Thomson Trap (`3D N = 17, 18, 28`; `4D N = 16`):** Starting from low-$\beta$ soft repulsion collapses almost all random starts into the smooth $1/r$ Thomson electrostatic basin, which has a *different* contact topology than the hard-sphere $L_\infty$ Tammes optimum.
@@ -51,7 +51,7 @@ Every coordinate set in [`tammes_results.json`](tammes_results.json) is independ
 | 3D $S^2$ | 20 | PROVEN (2026) | `0.676477138129652` | `47.431036°` | `+1.35e-16` | 39 | **2** | `0.25s` |
 | 3D $S^2$ | 22 | PROVEN (2026) | `0.710306258579691` | `44.740161°` | `+9.56e-16` | 42 | 0 | `0.34s` |
 | 3D $S^2$ | 24 | PROVEN (1961) | `0.723078468333509` | `43.690767°` | `+2.23e-16` | 60 | 0 | `0.10s` |
-| **3D $S^2$** | **28** | **ONLY OPEN $\le 32$** | **`0.773230262337967`** | **`39.355144°`** | **`+3.92e-15`** | **52** | **1** | **`4.45s`** |
+| **3D $S^2$** | **28** | **OPEN (1 of 2 $\le 32$)** | **`0.773230262337967`** | **`39.355144°`** | **`+3.92e-15`** | **52** | **1** | **`4.45s`** |
 | 3D $S^2$ | 30 | PROVEN (2026) | `0.781551875094988` | `38.597116°` | `+6.38e-16` | 63 | 0 | `0.75s` |
 | 3D $S^2$ | 32 | PROVEN (2026) | `0.793616614871263` | `37.475214°` | `+5.51e-16` | 66 | 0 | `0.37s` |
 | 4D $S^3$ | 13 | OPEN | `0.307295653981029` | `72.103671°` | `*` (11/11 digits) | 39 | 0 | `0.13s` |
